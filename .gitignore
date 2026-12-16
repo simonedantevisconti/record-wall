@@ -1,4 +1,7 @@
-node_modules/
-dist/
-.DS_Store
-*.local
+# Credenziali e variabili d'ambiente
+.env
+.env.*
+!.env.example
+
+# Netlify
+.netlify/
