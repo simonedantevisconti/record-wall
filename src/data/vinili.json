@@ -6,7 +6,8 @@
     "year": 2006,
     "value": null,
     "cover": "back-to-black.avif",
-    "color": "#263b49"
+    "color": "#263b49",
+    "audio": "rehab.mp3"
   },
   {
     "id": 2,
@@ -15,7 +16,8 @@
     "year": 2015,
     "value": null,
     "cover": "amy-soundtrack.avif",
-    "color": "#9d263c"
+    "color": "#9d263c",
+    "audio": "amy.mp3"
   },
   {
     "id": 3,
@@ -24,7 +26,8 @@
     "year": 2023,
     "value": null,
     "cover": "innamorato.avif",
-    "color": "#b9dbe3"
+    "color": "#b9dbe3",
+    "audio": "innamorato.mp3"
   },
   {
     "id": 4,
@@ -33,7 +36,8 @@
     "year": 2021,
     "value": null,
     "cover": "blu-celeste.avif",
-    "color": "#292929"
+    "color": "#292929",
+    "audio": "blu-celeste.mp3"
   },
   {
     "id": 5,
@@ -42,7 +46,8 @@
     "year": 2020,
     "value": null,
     "cover": "gemelli.avif",
-    "color": "#222633"
+    "color": "#222633",
+    "audio": "gemelli.mp3"
   },
   {
     "id": 6,
@@ -51,7 +56,8 @@
     "year": 2019,
     "value": null,
     "cover": "colpa-delle-favole.avif",
-    "color": "#6e6260"
+    "color": "#6e6260",
+    "audio": "colpa-delle-favole.mp3"
   },
   {
     "id": 7,
@@ -60,7 +66,8 @@
     "year": 2018,
     "value": null,
     "cover": "10.avif",
-    "color": "#e8ddd0"
+    "color": "#e8ddd0",
+    "audio": "10.mp3"
   },
   {
     "id": 8,
@@ -69,7 +76,8 @@
     "year": 2003,
     "value": null,
     "cover": "get-rich-or-die-trying.avif",
-    "color": "#a13c26"
+    "color": "#a13c26",
+    "audio": "get-rich-or-die-trying.mp3"
   },
   {
     "id": 9,
@@ -78,7 +86,8 @@
     "year": 1991,
     "value": null,
     "cover": "nevermind.avif",
-    "color": "#267f9e"
+    "color": "#267f9e",
+    "audio": "nevermind.mp3"
   },
   {
     "id": 10,
@@ -87,7 +96,8 @@
     "year": 1965,
     "value": null,
     "cover": "otis-blue.avif",
-    "color": "#374b60"
+    "color": "#374b60",
+    "audio": "otis-blue.mp3"
   },
   {
     "id": 11,
@@ -96,7 +106,8 @@
     "year": 1973,
     "value": null,
     "cover": "dark-side-of-the-moon.avif",
-    "color": "#17181c"
+    "color": "#17181c",
+    "audio": "the-dark-side-of-the-moon.mp3"
   },
   {
     "id": 12,
@@ -105,7 +116,8 @@
     "year": 2007,
     "value": null,
     "cover": "the-notorious-big-greatest-hits.avif",
-    "color": "#ddd9d2"
+    "color": "#ddd9d2",
+    "audio": "the-notorious-bog-greatest-hits.mp3"
   },
   {
     "id": 13,
@@ -114,7 +126,8 @@
     "year": 1977,
     "value": null,
     "cover": "burattino-senza-fili.avif",
-    "color": "#263b49"
+    "color": "#263b49",
+    "audio": "burattino-senza-fili.mp3"
   },
   {
     "id": 14,
@@ -123,7 +136,8 @@
     "year": 1970,
     "value": null,
     "cover": "new-morning.avif",
-    "color": "#9d263c"
+    "color": "#9d263c",
+    "audio": "new-morning.mp3"
   },
   {
     "id": 15,
@@ -132,7 +146,8 @@
     "year": 1995,
     "value": null,
     "cover": "whats-the-stoy-morning-glory.avif",
-    "color": "#b9dbe3"
+    "color": "#b9dbe3",
+    "audio": "whats-the-story-morning-glory.mp3"
   },
   {
     "id": 16,
@@ -141,7 +156,8 @@
     "year": 1995,
     "value": null,
     "cover": "pappa-di-latte.avif",
-    "color": "#292929"
+    "color": "#292929",
+    "audio": "pappa-di-latte.mp3"
   },
   {
     "id": 17,
@@ -150,7 +166,8 @@
     "year": 1960,
     "value": null,
     "cover": "story-of-a-broken-heart.jpg",
-    "color": "#222633"
+    "color": "#222633",
+    "audio": "story-of-a-broken-heart.mp3"
   },
   {
     "id": 18,
@@ -159,7 +176,8 @@
     "year": 2006,
     "value": null,
     "cover": "octoplus.avif",
-    "color": "#6e6260"
+    "color": "#6e6260",
+    "audio": "octoplus.mp3"
   },
   {
     "id": 19,
@@ -168,7 +186,8 @@
     "year": 2018,
     "value": null,
     "cover": "bohemian-rhapsody-soundtrack.avif",
-    "color": "#e8ddd0"
+    "color": "#e8ddd0",
+    "audio": "bohemian-rhapsody.mp3"
   },
   {
     "id": 20,
@@ -177,7 +196,8 @@
     "year": 1987,
     "value": null,
     "cover": "appetite-for-destruction.avif",
-    "color": "#a13c26"
+    "color": "#a13c26",
+    "audio": "appetite-for-destruction.mp3"
   },
   {
     "id": 21,
@@ -186,7 +206,8 @@
     "year": 1959,
     "value": null,
     "cover": "kind-of-blue.avif",
-    "color": "#267f9e"
+    "color": "#267f9e",
+    "audio": "kind-of-blue.mp3"
   },
   {
     "id": 22,
@@ -195,7 +216,8 @@
     "year": 1975,
     "value": null,
     "cover": "rimmel.avif",
-    "color": "#374b60"
+    "color": "#374b60",
+    "audio": "rimmel.mp3"
   },
   {
     "id": 23,
@@ -204,7 +226,8 @@
     "year": 1979,
     "value": null,
     "cover": "london-calling.avif",
-    "color": "#17181c"
+    "color": "#17181c",
+    "audio": "london-calling.mp3"
   },
   {
     "id": 24,
@@ -213,7 +236,8 @@
     "year": 2019,
     "value": null,
     "cover": "in-a-mellow-tone.avif",
-    "color": "#ddd9d2"
+    "color": "#ddd9d2",
+    "audio": "in-a-mellow-tone.mp3"
   },
   {
     "id": 25,
@@ -222,7 +246,8 @@
     "year": 1952,
     "value": null,
     "cover": "la-vie-en-rose.avif",
-    "color": "#263b49"
+    "color": "#263b49",
+    "audio": "la-vie-en-rose.mp3"
   },
   {
     "id": 26,
@@ -231,7 +256,8 @@
     "year": 2023,
     "value": null,
     "cover": "classic-musical-masterpieces.avif",
-    "color": "#9d263c"
+    "color": "#9d263c",
+    "audio": "classic-music-masterpiece.mp3"
   },
   {
     "id": 27,
@@ -240,7 +266,8 @@
     "year": 1983,
     "value": null,
     "cover": "la-donna-cannone.avif",
-    "color": "#b9dbe3"
+    "color": "#b9dbe3",
+    "audio": "la-donna-cannone.mp3"
   },
   {
     "id": 28,
@@ -249,7 +276,8 @@
     "year": 1962,
     "value": null,
     "cover": "ray-charlese-sings.avif",
-    "color": "#292929"
+    "color": "#292929",
+    "audio": "ray-charles-sings.mp3"
   },
   {
     "id": 29,
@@ -258,7 +286,8 @@
     "year": 1988,
     "value": null,
     "cover": "for-president.avif",
-    "color": "#222633"
+    "color": "#222633",
+    "audio": "for-president.mp3"
   },
   {
     "id": 30,
@@ -267,7 +296,8 @@
     "year": 1989,
     "value": null,
     "cover": "foreign-affair.avif",
-    "color": "#6e6260"
+    "color": "#6e6260",
+    "audio": "foreign-affair.mp3"
   },
   {
     "id": 31,
@@ -276,7 +306,8 @@
     "year": 2019,
     "value": null,
     "cover": "persona.avif",
-    "color": "#e8ddd0"
+    "color": "#e8ddd0",
+    "audio": "persona.mp3"
   },
   {
     "id": 32,
@@ -285,7 +316,8 @@
     "year": 1958,
     "value": null,
     "cover": "the-best-of.avif",
-    "color": "#a13c26"
+    "color": "#a13c26",
+    "audio": "the-best-of.mp3"
   },
   {
     "id": 33,
@@ -294,7 +326,8 @@
     "year": 2008,
     "value": null,
     "cover": "808s-&-heartbreak.avif",
-    "color": "#267f9e"
+    "color": "#267f9e",
+    "audio": "808s-&-heartbreak.mp3"
   },
   {
     "id": 34,
@@ -303,7 +336,8 @@
     "year": 1985,
     "value": null,
     "cover": "whitney.avif",
-    "color": "#374b60"
+    "color": "#374b60",
+    "audio": "whitney-houston.mp3"
   },
   {
     "id": 35,
@@ -312,7 +346,8 @@
     "year": 1968,
     "value": null,
     "cover": "disney-songs.avif",
-    "color": "#17181c"
+    "color": "#17181c",
+    "audio": "disney-songs-the-satchmo-way.mp3"
   },
   {
     "id": 36,
@@ -321,7 +356,8 @@
     "year": 2001,
     "value": null,
     "cover": "live-at-montreux-1969.avif",
-    "color": "#ddd9d2"
+    "color": "#ddd9d2",
+    "audio": "live-at-montreux-1969.mp3"
   },
   {
     "id": 37,
@@ -330,7 +366,8 @@
     "year": 1988,
     "value": null,
     "cover": "straight-outta-compton.avif",
-    "color": "#263b49"
+    "color": "#263b49",
+    "audio": "straight-outta-compton.mp3"
   },
   {
     "id": 38,
@@ -339,7 +376,8 @@
     "year": 1976,
     "value": null,
     "cover": "ullalla.jpeg",
-    "color": "#9d263c"
+    "color": "#9d263c",
+    "audio": "ullalla.mp3"
   },
   {
     "id": 39,
@@ -348,7 +386,8 @@
     "year": 1995,
     "value": null,
     "cover": "i-grandi-successi-di.avif",
-    "color": "#b9dbe3"
+    "color": "#b9dbe3",
+    "audio": "i-grandi-successi.mp3"
   },
   {
     "id": 40,
@@ -357,7 +396,8 @@
     "year": 2021,
     "value": null,
     "cover": "solo.jpeg",
-    "color": "#292929"
+    "color": "#292929",
+    "audio": "solo.mp3"
   },
   {
     "id": 41,
@@ -366,7 +406,8 @@
     "year": 1981,
     "value": null,
     "cover": "la-voce-del-padrone.jpeg",
-    "color": "#222633"
+    "color": "#222633",
+    "audio": "la-voce-del-padrone.mp3"
   },
   {
     "id": 42,
@@ -375,7 +416,8 @@
     "year": 1960,
     "value": null,
     "cover": "the-best-of-sinatra.jpg",
-    "color": "#6e6260"
+    "color": "#6e6260",
+    "audio": "the-best-of-sinatra.mp3"
   },
   {
     "id": 43,
@@ -384,7 +426,8 @@
     "year": 1970,
     "value": null,
     "cover": "emozioni.avif",
-    "color": "#e8ddd0"
+    "color": "#e8ddd0",
+    "audio": "emzoioni.mp3"
   },
   {
     "id": 44,
@@ -393,7 +436,8 @@
     "year": 1986,
     "value": null,
     "cover": "dirty-work.jpg",
-    "color": "#a13c26"
+    "color": "#a13c26",
+    "audio": "dirty-work.mp3"
   },
   {
     "id": 45,
@@ -402,7 +446,8 @@
     "year": 1977,
     "value": null,
     "cover": "profile.webp",
-    "color": "#267f9e"
+    "color": "#267f9e",
+    "audio": "profile.mp3"
   },
   {
     "id": 46,
@@ -411,6 +456,7 @@
     "year": 2026,
     "value": null,
     "cover": "visitor.avif",
-    "color": "#374b60"
+    "color": "#374b60",
+    "audio": "visitor.mp3"
   }
 ]
