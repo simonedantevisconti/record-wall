@@ -2,6 +2,8 @@ import Cover from "./Cover.jsx";
 export default function RecordPlayer({
   record,
   playing,
+  loading,
+  error,
   onPlay,
   onClose,
   onStep,
@@ -51,7 +53,7 @@ export default function RecordPlayer({
         </div>
         <div className="player-meta">
           <b>{record.title}</b>
-          <small>Anteprima sonora sintetica</small>
+          <small>{loading ? "Caricamento…" : playing ? "In riproduzione" : "Ascolta il brano"}</small>
         </div>
         <div
           className={`equalizer ${playing ? "active" : ""}`}
@@ -67,12 +69,13 @@ export default function RecordPlayer({
             ‹
           </button>
           <button aria-label={playing ? "Pausa" : "Riproduci"} onClick={onPlay}>
-            {playing ? "Ⅱ" : "▶"}
+            {loading ? "…" : playing ? "Ⅱ" : "▶"}
           </button>
           <button aria-label="Successivo" onClick={() => onStep(1)}>
             ›
           </button>
         </div>
+        {error && <p className="audio-error" role="alert">{error}</p>}
       </div>
     </>
   );

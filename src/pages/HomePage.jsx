@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef, useCallback } from "react";
+import useAudioPlayer from "../hooks/useAudioPlayer.js";
 import records from "../data/vinili.json";
 import Header from "../components/Header.jsx";
 import Footer from "../components/Footer.jsx";
@@ -24,25 +25,13 @@ export default function HomePage() {
   const [size, setSize] = useState(dimensions),
     [focus, setFocus] = useState(5),
     [selected, setSelected] = useState(null),
-    [playing, setPlaying] = useState(false),
     [origin, setOrigin] = useState({ x: 0, y: 300 });
   const drag = useRef(null),
     wheel = useRef(0),
-    audio = useRef(null),
     wall = useRef(null),
     shelfRef = useRef(null);
   const active = selected === null ? null : records[selected];
-  const stop = useCallback(() => {
-    const a = audio.current;
-    if (a) {
-      a.gain.gain.setTargetAtTime(0, a.ctx.currentTime, 0.06);
-      setTimeout(() => {
-        a.ctx.close().catch(() => {});
-      }, 350);
-      audio.current = null;
-    }
-    setPlaying(false);
-  }, []);
+  const { playing, loading, error, stop, toggle } = useAudioPlayer(active?.id);
   const close = useCallback(() => {
     stop();
     setSelected(null);
@@ -77,42 +66,6 @@ export default function HomePage() {
     },
     [selected, open],
   );
-  const toggle = useCallback(() => {
-    if (selected === null) return;
-    if (audio.current) {
-      stop();
-      return;
-    }
-    const Audio = window.AudioContext || window.webkitAudioContext;
-    if (!Audio) return;
-    const ctx = new Audio();
-    const gain = ctx.createGain();
-    gain.gain.value = 0;
-    gain.connect(ctx.destination);
-    gain.gain.linearRampToValueAtTime(0.065, ctx.currentTime + 1.2);
-    const root = 110 * 2 ** ((selected % 12) / 12);
-    [1, 1.25, 1.5].forEach((ratio, i) => {
-      const osc = ctx.createOscillator(),
-        g = ctx.createGain();
-      osc.type = "triangle";
-      osc.frequency.value = root * ratio;
-      g.gain.value = 0.18 / (i + 1);
-      osc.connect(g).connect(gain);
-      osc.start();
-    });
-    const buffer = ctx.createBuffer(1, ctx.sampleRate * 2, ctx.sampleRate);
-    const data = buffer.getChannelData(0);
-    for (let i = 0; i < data.length; i++)
-      data[i] = Math.random() > 0.9994 ? (Math.random() - 0.5) * 0.8 : 0;
-    const noise = ctx.createBufferSource();
-    noise.buffer = buffer;
-    noise.loop = true;
-    noise.connect(gain);
-    noise.start();
-    audio.current = { ctx, gain };
-    ctx.resume().catch(() => {});
-    setPlaying(true);
-  }, [selected, stop]);
   useEffect(() => {
     const resize = () => setSize(dimensions());
     window.addEventListener("resize", resize);
@@ -137,12 +90,6 @@ export default function HomePage() {
     window.addEventListener("keydown", key);
     return () => window.removeEventListener("keydown", key);
   }, [close, step, toggle, selected]);
-  useEffect(
-    () => () => {
-      audio.current?.ctx.close().catch(() => {});
-    },
-    [],
-  );
   const shelfLeft = Math.max(420, (1600 - size.visible) / 2 + 8),
     shelfRight = Math.min(1262, (1600 + size.visible) / 2 - 8),
     count = Math.max(
@@ -174,6 +121,8 @@ export default function HomePage() {
               key={active.id}
               record={active}
               playing={playing}
+              loading={loading}
+              error={error}
               onPlay={toggle}
               onClose={close}
               onStep={step}

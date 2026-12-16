@@ -298,3 +298,5 @@
     transform: scaleY(1.5);
   }
 }
+
+.audio-error { flex: 0 0 100%; margin: 0; font-size: 10px; color: #9c2525; overflow-wrap: anywhere; }
