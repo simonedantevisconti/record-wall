@@ -1,5 +1,35 @@
 [
   {
+    "id": 8,
+    "title": "Get Rich or Die Trying",
+    "artist": "50 Cent",
+    "year": 2003,
+    "value": null,
+    "cover": "get-rich-or-die-trying.avif",
+    "color": "#a13c26",
+    "audio": "get-rich-or-die-trying.mp3"
+  },
+  {
+    "id": 45,
+    "title": "Profile",
+    "artist": "Alan Price",
+    "year": 1977,
+    "value": null,
+    "cover": "profile.webp",
+    "color": "#267f9e",
+    "audio": "profile.mp3"
+  },
+  {
+    "id": 7,
+    "title": "10",
+    "artist": "Alessandra Amoroso",
+    "year": 2018,
+    "value": null,
+    "cover": "10.avif",
+    "color": "#e8ddd0",
+    "audio": "10.mp3"
+  },
+  {
     "id": 1,
     "title": "Back to Black",
     "artist": "Amy Winehouse",
@@ -18,6 +48,16 @@
     "cover": "amy-soundtrack.avif",
     "color": "#9d263c",
     "audio": "amy.mp3"
+  },
+  {
+    "id": 38,
+    "title": "Ullalla",
+    "artist": "Antonello Venditti",
+    "year": 1976,
+    "value": null,
+    "cover": "ullalla.jpeg",
+    "color": "#9d263c",
+    "audio": "ullalla.mp3"
   },
   {
     "id": 3,
@@ -40,96 +80,6 @@
     "audio": "blu-celeste.mp3"
   },
   {
-    "id": 5,
-    "title": "Gemelli",
-    "artist": "Ernia",
-    "year": 2020,
-    "value": null,
-    "cover": "gemelli.avif",
-    "color": "#222633",
-    "audio": "gemelli.mp3"
-  },
-  {
-    "id": 6,
-    "title": "Colpa delle Favole",
-    "artist": "Ultimo",
-    "year": 2019,
-    "value": null,
-    "cover": "colpa-delle-favole.avif",
-    "color": "#6e6260",
-    "audio": "colpa-delle-favole.mp3"
-  },
-  {
-    "id": 7,
-    "title": "10",
-    "artist": "Alessandra Amoroso",
-    "year": 2018,
-    "value": null,
-    "cover": "10.avif",
-    "color": "#e8ddd0",
-    "audio": "10.mp3"
-  },
-  {
-    "id": 8,
-    "title": "Get Rich or Die Trying",
-    "artist": "50 Cent",
-    "year": 2003,
-    "value": null,
-    "cover": "get-rich-or-die-trying.avif",
-    "color": "#a13c26",
-    "audio": "get-rich-or-die-trying.mp3"
-  },
-  {
-    "id": 9,
-    "title": "Nevermind",
-    "artist": "Nirvana",
-    "year": 1991,
-    "value": null,
-    "cover": "nevermind.avif",
-    "color": "#267f9e",
-    "audio": "nevermind.mp3"
-  },
-  {
-    "id": 10,
-    "title": "Otis Blue",
-    "artist": "Otis Redding",
-    "year": 1965,
-    "value": null,
-    "cover": "otis-blue.avif",
-    "color": "#374b60",
-    "audio": "otis-blue.mp3"
-  },
-  {
-    "id": 11,
-    "title": "Dark Side of the Moon",
-    "artist": "Pink Floyd",
-    "year": 1973,
-    "value": null,
-    "cover": "dark-side-of-the-moon.avif",
-    "color": "#17181c",
-    "audio": "the-dark-side-of-the-moon.mp3"
-  },
-  {
-    "id": 12,
-    "title": "Greatest Hits",
-    "artist": "The Notorious Big",
-    "year": 2007,
-    "value": null,
-    "cover": "the-notorious-big-greatest-hits.avif",
-    "color": "#ddd9d2",
-    "audio": "the-notorious-bog-greatest-hits.mp3"
-  },
-  {
-    "id": 13,
-    "title": "Burattino senza fili",
-    "artist": "Edoardo Bennato",
-    "year": 1977,
-    "value": null,
-    "cover": "burattino-senza-fili.avif",
-    "color": "#263b49",
-    "audio": "burattino-senza-fili.mp3"
-  },
-  {
     "id": 14,
     "title": "New Morning",
     "artist": "Bob Dylan",
@@ -138,246 +88,6 @@
     "cover": "new-morning.avif",
     "color": "#9d263c",
     "audio": "new-morning.mp3"
-  },
-  {
-    "id": 15,
-    "title": "(What's the story) Morning Glory?",
-    "artist": "Oasis",
-    "year": 1995,
-    "value": null,
-    "cover": "whats-the-stoy-morning-glory.avif",
-    "color": "#b9dbe3",
-    "audio": "whats-the-story-morning-glory.mp3"
-  },
-  {
-    "id": 16,
-    "title": "Pappa di Latte",
-    "artist": "Mina",
-    "year": 1995,
-    "value": null,
-    "cover": "pappa-di-latte.avif",
-    "color": "#292929",
-    "audio": "pappa-di-latte.mp3"
-  },
-  {
-    "id": 17,
-    "title": "Story of a Broken Heart",
-    "artist": "Johnny Cash",
-    "year": 1960,
-    "value": null,
-    "cover": "story-of-a-broken-heart.jpg",
-    "color": "#222633",
-    "audio": "story-of-a-broken-heart.mp3"
-  },
-  {
-    "id": 18,
-    "title": "Octoplus",
-    "artist": "Paura",
-    "year": 2006,
-    "value": null,
-    "cover": "octoplus.avif",
-    "color": "#6e6260",
-    "audio": "octoplus.mp3"
-  },
-  {
-    "id": 19,
-    "title": "Bohemian Rhapsody Soundtrack",
-    "artist": "Queen",
-    "year": 2018,
-    "value": null,
-    "cover": "bohemian-rhapsody-soundtrack.avif",
-    "color": "#e8ddd0",
-    "audio": "bohemian-rhapsody.mp3"
-  },
-  {
-    "id": 20,
-    "title": "Appetite for Destruction",
-    "artist": "Guns n Roses",
-    "year": 1987,
-    "value": null,
-    "cover": "appetite-for-destruction.avif",
-    "color": "#a13c26",
-    "audio": "appetite-for-destruction.mp3"
-  },
-  {
-    "id": 21,
-    "title": "Kind of Blue",
-    "artist": "Miles Davis",
-    "year": 1959,
-    "value": null,
-    "cover": "kind-of-blue.avif",
-    "color": "#267f9e",
-    "audio": "kind-of-blue.mp3"
-  },
-  {
-    "id": 22,
-    "title": "Rimmel",
-    "artist": "De Gregori",
-    "year": 1975,
-    "value": null,
-    "cover": "rimmel.avif",
-    "color": "#374b60",
-    "audio": "rimmel.mp3"
-  },
-  {
-    "id": 23,
-    "title": "London Calling",
-    "artist": "The Clash",
-    "year": 1979,
-    "value": null,
-    "cover": "london-calling.avif",
-    "color": "#17181c",
-    "audio": "london-calling.mp3"
-  },
-  {
-    "id": 24,
-    "title": "In a Mellow Tone",
-    "artist": "Louis Armstrong",
-    "year": 2019,
-    "value": null,
-    "cover": "in-a-mellow-tone.avif",
-    "color": "#ddd9d2",
-    "audio": "in-a-mellow-tone.mp3"
-  },
-  {
-    "id": 25,
-    "title": "La Vie en Rose",
-    "artist": "Edith Piaf",
-    "year": 1952,
-    "value": null,
-    "cover": "la-vie-en-rose.avif",
-    "color": "#263b49",
-    "audio": "la-vie-en-rose.mp3"
-  },
-  {
-    "id": 26,
-    "title": "Classic Music Masterpiece",
-    "artist": "Mozart",
-    "year": 2023,
-    "value": null,
-    "cover": "classic-musical-masterpieces.avif",
-    "color": "#9d263c",
-    "audio": "classic-music-masterpiece.mp3"
-  },
-  {
-    "id": 27,
-    "title": "La Donna Cannone",
-    "artist": "Francesco de Gregori",
-    "year": 1983,
-    "value": null,
-    "cover": "la-donna-cannone.avif",
-    "color": "#b9dbe3",
-    "audio": "la-donna-cannone.mp3"
-  },
-  {
-    "id": 28,
-    "title": "Ray Charles Sings",
-    "artist": "Ray Charles",
-    "year": 1962,
-    "value": null,
-    "cover": "ray-charlese-sings.avif",
-    "color": "#292929",
-    "audio": "ray-charles-sings.mp3"
-  },
-  {
-    "id": 29,
-    "title": "For President",
-    "artist": "Jovanotti",
-    "year": 1988,
-    "value": null,
-    "cover": "for-president.avif",
-    "color": "#222633",
-    "audio": "for-president.mp3"
-  },
-  {
-    "id": 30,
-    "title": "Foreign Affair",
-    "artist": "Tina Turner",
-    "year": 1989,
-    "value": null,
-    "cover": "foreign-affair.avif",
-    "color": "#6e6260",
-    "audio": "foreign-affair.mp3"
-  },
-  {
-    "id": 31,
-    "title": "Persona",
-    "artist": "Marracash",
-    "year": 2019,
-    "value": null,
-    "cover": "persona.avif",
-    "color": "#e8ddd0",
-    "audio": "persona.mp3"
-  },
-  {
-    "id": 32,
-    "title": "The best of",
-    "artist": "Muddy Waters",
-    "year": 1958,
-    "value": null,
-    "cover": "the-best-of.avif",
-    "color": "#a13c26",
-    "audio": "the-best-of.mp3"
-  },
-  {
-    "id": 33,
-    "title": "808s & Heartbreak",
-    "artist": "Kanye West",
-    "year": 2008,
-    "value": null,
-    "cover": "808s-&-heartbreak.avif",
-    "color": "#267f9e",
-    "audio": "808s-&-heartbreak.mp3"
-  },
-  {
-    "id": 34,
-    "title": "Whitney Houston",
-    "artist": "Whitney Houston",
-    "year": 1985,
-    "value": null,
-    "cover": "whitney.avif",
-    "color": "#374b60",
-    "audio": "whitney-houston.mp3"
-  },
-  {
-    "id": 35,
-    "title": "Disney Songs the Satchmo Way",
-    "artist": "Louis Armstrong",
-    "year": 1968,
-    "value": null,
-    "cover": "disney-songs.avif",
-    "color": "#17181c",
-    "audio": "disney-songs-the-satchmo-way.mp3"
-  },
-  {
-    "id": 36,
-    "title": "Live at Montreux 1969",
-    "artist": "Ella Fitzgerald",
-    "year": 2001,
-    "value": null,
-    "cover": "live-at-montreux-1969.avif",
-    "color": "#ddd9d2",
-    "audio": "live-at-montreux-1969.mp3"
-  },
-  {
-    "id": 37,
-    "title": "Straight Outta Compton",
-    "artist": "NWA",
-    "year": 1988,
-    "value": null,
-    "cover": "straight-outta-compton.avif",
-    "color": "#263b49",
-    "audio": "straight-outta-compton.mp3"
-  },
-  {
-    "id": 38,
-    "title": "Ullalla",
-    "artist": "Antonello Venditti",
-    "year": 1976,
-    "value": null,
-    "cover": "ullalla.jpeg",
-    "color": "#9d263c",
-    "audio": "ullalla.mp3"
   },
   {
     "id": 39,
@@ -390,14 +100,64 @@
     "audio": "i-grandi-successi.mp3"
   },
   {
-    "id": 40,
-    "title": "Solo",
-    "artist": "Ultimo",
-    "year": 2021,
+    "id": 22,
+    "title": "Rimmel",
+    "artist": "De Gregori",
+    "year": 1975,
     "value": null,
-    "cover": "solo.jpeg",
-    "color": "#292929",
-    "audio": "solo.mp3"
+    "cover": "rimmel.avif",
+    "color": "#374b60",
+    "audio": "rimmel.mp3"
+  },
+  {
+    "id": 25,
+    "title": "La Vie en Rose",
+    "artist": "Edith Piaf",
+    "year": 1952,
+    "value": null,
+    "cover": "la-vie-en-rose.avif",
+    "color": "#263b49",
+    "audio": "la-vie-en-rose.mp3"
+  },
+  {
+    "id": 13,
+    "title": "Burattino senza fili",
+    "artist": "Edoardo Bennato",
+    "year": 1977,
+    "value": null,
+    "cover": "burattino-senza-fili.avif",
+    "color": "#263b49",
+    "audio": "burattino-senza-fili.mp3"
+  },
+  {
+    "id": 36,
+    "title": "Live at Montreux 1969",
+    "artist": "Ella Fitzgerald",
+    "year": 2001,
+    "value": null,
+    "cover": "live-at-montreux-1969.avif",
+    "color": "#ddd9d2",
+    "audio": "live-at-montreux-1969.mp3"
+  },
+  {
+    "id": 5,
+    "title": "Gemelli",
+    "artist": "Ernia",
+    "year": 2020,
+    "value": null,
+    "cover": "gemelli.avif",
+    "color": "#222633",
+    "audio": "gemelli.mp3"
+  },
+  {
+    "id": 27,
+    "title": "La Donna Cannone",
+    "artist": "Francesco de Gregori",
+    "year": 1983,
+    "value": null,
+    "cover": "la-donna-cannone.avif",
+    "color": "#b9dbe3",
+    "audio": "la-donna-cannone.mp3"
   },
   {
     "id": 41,
@@ -420,6 +180,66 @@
     "audio": "the-best-of-sinatra.mp3"
   },
   {
+    "id": 20,
+    "title": "Appetite for Destruction",
+    "artist": "Guns n Roses",
+    "year": 1987,
+    "value": null,
+    "cover": "appetite-for-destruction.avif",
+    "color": "#a13c26",
+    "audio": "appetite-for-destruction.mp3"
+  },
+  {
+    "id": 17,
+    "title": "Story of a Broken Heart",
+    "artist": "Johnny Cash",
+    "year": 1960,
+    "value": null,
+    "cover": "story-of-a-broken-heart.jpg",
+    "color": "#222633",
+    "audio": "story-of-a-broken-heart.mp3"
+  },
+  {
+    "id": 29,
+    "title": "For President",
+    "artist": "Jovanotti",
+    "year": 1988,
+    "value": null,
+    "cover": "for-president.avif",
+    "color": "#222633",
+    "audio": "for-president.mp3"
+  },
+  {
+    "id": 33,
+    "title": "808s & Heartbreak",
+    "artist": "Kanye West",
+    "year": 2008,
+    "value": null,
+    "cover": "808s-&-heartbreak.avif",
+    "color": "#267f9e",
+    "audio": "808s-&-heartbreak.mp3"
+  },
+  {
+    "id": 24,
+    "title": "In a Mellow Tone",
+    "artist": "Louis Armstrong",
+    "year": 2019,
+    "value": null,
+    "cover": "in-a-mellow-tone.avif",
+    "color": "#ddd9d2",
+    "audio": "in-a-mellow-tone.mp3"
+  },
+  {
+    "id": 35,
+    "title": "Disney Songs the Satchmo Way",
+    "artist": "Louis Armstrong",
+    "year": 1968,
+    "value": null,
+    "cover": "disney-songs.avif",
+    "color": "#17181c",
+    "audio": "disney-songs-the-satchmo-way.mp3"
+  },
+  {
     "id": 43,
     "title": "Emozioni",
     "artist": "Lucio Battisti",
@@ -428,6 +248,136 @@
     "cover": "emozioni.avif",
     "color": "#e8ddd0",
     "audio": "emzoioni.mp3"
+  },
+  {
+    "id": 31,
+    "title": "Persona",
+    "artist": "Marracash",
+    "year": 2019,
+    "value": null,
+    "cover": "persona.avif",
+    "color": "#e8ddd0",
+    "audio": "persona.mp3"
+  },
+  {
+    "id": 21,
+    "title": "Kind of Blue",
+    "artist": "Miles Davis",
+    "year": 1959,
+    "value": null,
+    "cover": "kind-of-blue.avif",
+    "color": "#267f9e",
+    "audio": "kind-of-blue.mp3"
+  },
+  {
+    "id": 16,
+    "title": "Pappa di Latte",
+    "artist": "Mina",
+    "year": 1995,
+    "value": null,
+    "cover": "pappa-di-latte.avif",
+    "color": "#292929",
+    "audio": "pappa-di-latte.mp3"
+  },
+  {
+    "id": 26,
+    "title": "Classic Music Masterpiece",
+    "artist": "Mozart",
+    "year": 2023,
+    "value": null,
+    "cover": "classic-musical-masterpieces.avif",
+    "color": "#9d263c",
+    "audio": "classic-music-masterpiece.mp3"
+  },
+  {
+    "id": 32,
+    "title": "The best of",
+    "artist": "Muddy Waters",
+    "year": 1958,
+    "value": null,
+    "cover": "the-best-of.avif",
+    "color": "#a13c26",
+    "audio": "the-best-of.mp3"
+  },
+  {
+    "id": 9,
+    "title": "Nevermind",
+    "artist": "Nirvana",
+    "year": 1991,
+    "value": null,
+    "cover": "nevermind.avif",
+    "color": "#267f9e",
+    "audio": "nevermind.mp3"
+  },
+  {
+    "id": 37,
+    "title": "Straight Outta Compton",
+    "artist": "NWA",
+    "year": 1988,
+    "value": null,
+    "cover": "straight-outta-compton.avif",
+    "color": "#263b49",
+    "audio": "straight-outta-compton.mp3"
+  },
+  {
+    "id": 15,
+    "title": "(What's the story) Morning Glory?",
+    "artist": "Oasis",
+    "year": 1995,
+    "value": null,
+    "cover": "whats-the-stoy-morning-glory.avif",
+    "color": "#b9dbe3",
+    "audio": "whats-the-story-morning-glory.mp3"
+  },
+  {
+    "id": 10,
+    "title": "Otis Blue",
+    "artist": "Otis Redding",
+    "year": 1965,
+    "value": null,
+    "cover": "otis-blue.avif",
+    "color": "#374b60",
+    "audio": "otis-blue.mp3"
+  },
+  {
+    "id": 18,
+    "title": "Octoplus",
+    "artist": "Paura",
+    "year": 2006,
+    "value": null,
+    "cover": "octoplus.avif",
+    "color": "#6e6260",
+    "audio": "octoplus.mp3"
+  },
+  {
+    "id": 11,
+    "title": "Dark Side of the Moon",
+    "artist": "Pink Floyd",
+    "year": 1973,
+    "value": null,
+    "cover": "dark-side-of-the-moon.avif",
+    "color": "#17181c",
+    "audio": "the-dark-side-of-the-moon.mp3"
+  },
+  {
+    "id": 19,
+    "title": "Bohemian Rhapsody Soundtrack",
+    "artist": "Queen",
+    "year": 2018,
+    "value": null,
+    "cover": "bohemian-rhapsody-soundtrack.avif",
+    "color": "#e8ddd0",
+    "audio": "bohemian-rhapsody.mp3"
+  },
+  {
+    "id": 28,
+    "title": "Ray Charles Sings",
+    "artist": "Ray Charles",
+    "year": 1962,
+    "value": null,
+    "cover": "ray-charlese-sings.avif",
+    "color": "#292929",
+    "audio": "ray-charles-sings.mp3"
   },
   {
     "id": 44,
@@ -440,16 +390,6 @@
     "audio": "dirty-work.mp3"
   },
   {
-    "id": 45,
-    "title": "Profile",
-    "artist": "Alan Price",
-    "year": 1977,
-    "value": null,
-    "cover": "profile.webp",
-    "color": "#267f9e",
-    "audio": "profile.mp3"
-  },
-  {
     "id": 46,
     "title": "Visitor",
     "artist": "Sienna Spiro",
@@ -458,5 +398,65 @@
     "cover": "visitor.avif",
     "color": "#374b60",
     "audio": "visitor.mp3"
+  },
+  {
+    "id": 23,
+    "title": "London Calling",
+    "artist": "The Clash",
+    "year": 1979,
+    "value": null,
+    "cover": "london-calling.avif",
+    "color": "#17181c",
+    "audio": "london-calling.mp3"
+  },
+  {
+    "id": 12,
+    "title": "Greatest Hits",
+    "artist": "The Notorious Big",
+    "year": 2007,
+    "value": null,
+    "cover": "the-notorious-big-greatest-hits.avif",
+    "color": "#ddd9d2",
+    "audio": "the-notorious-bog-greatest-hits.mp3"
+  },
+  {
+    "id": 30,
+    "title": "Foreign Affair",
+    "artist": "Tina Turner",
+    "year": 1989,
+    "value": null,
+    "cover": "foreign-affair.avif",
+    "color": "#6e6260",
+    "audio": "foreign-affair.mp3"
+  },
+  {
+    "id": 6,
+    "title": "Colpa delle Favole",
+    "artist": "Ultimo",
+    "year": 2019,
+    "value": null,
+    "cover": "colpa-delle-favole.avif",
+    "color": "#6e6260",
+    "audio": "colpa-delle-favole.mp3"
+  },
+  {
+    "id": 40,
+    "title": "Solo",
+    "artist": "Ultimo",
+    "year": 2021,
+    "value": null,
+    "cover": "solo.jpeg",
+    "color": "#292929",
+    "audio": "solo.mp3"
+  },
+  {
+    "id": 34,
+    "title": "Whitney Houston",
+    "artist": "Whitney Houston",
+    "year": 1985,
+    "value": null,
+    "cover": "whitney.avif",
+    "color": "#374b60",
+    "audio": "whitney-houston.mp3"
   }
 ]

@@ -191,7 +191,12 @@ export default function HomePage() {
           <Shelf
             records={records.slice(start, start + count)}
             selected={active?.id}
-            onSelect={(id, el) => open(id - 1, el)}
+            onSelect={(id, el) =>
+              open(
+                records.findIndex((record) => record.id === id),
+                el,
+              )
+            }
             style={{ left: shelfLeft, width: count * 18.3 }}
           />
         </div>
