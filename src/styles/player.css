@@ -5,6 +5,7 @@
   width: 260px;
   height: 260px;
 }
+
 .sleeve {
   position: absolute;
   inset: 0;
@@ -12,6 +13,7 @@
   box-shadow: 0 22px 40px -15px #26233366;
   animation: unfold 0.82s cubic-bezier(0.3, 0.7, 0.2, 1) both;
 }
+
 .disc {
   position: absolute;
   top: 12px;
@@ -30,6 +32,7 @@
   display: grid;
   place-items: center;
 }
+
 .disc::after {
   content: "";
   position: absolute;
@@ -46,6 +49,7 @@
   animation: spin 1.8s linear infinite paused;
   pointer-events: none;
 }
+
 .disc-label {
   width: 76px;
   height: 76px;
@@ -55,6 +59,7 @@
   animation: spin 1.8s linear infinite paused;
   position: relative;
 }
+
 .disc-label::after {
   content: "";
   position: absolute;
@@ -62,10 +67,12 @@
   background: #111;
   border-radius: 50%;
 }
+
 .playing .disc-label,
 .playing .disc::after {
   animation-play-state: running;
 }
+
 .tonearm {
   position: absolute;
   left: 375px;
@@ -79,6 +86,7 @@
   transition: transform 0.9s var(--ease);
   animation: appear 0.5s 1.15s both;
 }
+
 .tonearm i {
   position: absolute;
   top: 9px;
@@ -89,6 +97,7 @@
   border-radius: 3px;
   box-shadow: 2px 2px 3px #0003;
 }
+
 .tonearm i::after {
   content: "";
   position: absolute;
@@ -100,33 +109,38 @@
   transform: rotate(17deg);
   border-radius: 2px;
 }
+
 .playing .tonearm {
   transform: rotate(27deg);
 }
+
 .record-info {
   position: absolute;
-  bottom: 22px;
+  bottom: 132px;
   left: 28px;
-  max-width: 65%;
+  max-width: calc(100% - 320px);
   animation: rise 0.6s 0.45s both;
 }
+
 .record-info span,
 .record-info small {
   font: 9px var(--mono);
   text-transform: uppercase;
 }
+
 .record-info h1 {
-  font-size: 44px;
+  font-size: 36px;
   font-weight: 800;
-  line-height: 0.92;
+  line-height: 1;
   letter-spacing: -0.04em;
   text-transform: uppercase;
   margin: 8px 0 10px;
 }
+
 .player {
   position: absolute;
   right: 28px;
-  bottom: 22px;
+  bottom: 132px;
   width: 236px;
   padding: 10px;
   display: flex;
@@ -140,15 +154,18 @@
   box-shadow: 0 5px 18px #0001;
   animation: rise 0.6s 0.65s both;
 }
+
 .player-cover {
   width: 40px;
   height: 40px;
 }
+
 .player-meta {
   flex: 1;
   min-width: 0;
   font-size: 10px;
 }
+
 .player-meta b,
 .player-meta small {
   display: block;
@@ -156,23 +173,27 @@
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+
 .controls {
   display: flex;
   justify-content: space-around;
   width: 100%;
   align-items: center;
 }
+
 .controls button {
   font-size: 20px;
   min-width: 32px;
   min-height: 30px;
 }
+
 .equalizer {
   display: flex;
   gap: 2px;
   align-items: center;
   height: 16px;
 }
+
 .equalizer i {
   display: block;
   width: 2px;
@@ -180,31 +201,39 @@
   background: #333;
   transform: scaleY(0.5);
 }
+
 .equalizer.active i {
   animation: bounce 0.6s infinite alternate;
 }
+
 .equalizer i:nth-child(2) {
   animation-delay: 0.15s;
 }
+
 .equalizer i:nth-child(3) {
   animation-delay: 0.3s;
 }
+
 .compact .record-stage {
   transform: scale(0.75);
   transform-origin: center;
   left: calc(50% - 160px);
 }
+
 .compact .record-info {
   left: 6px;
   max-width: 58%;
 }
+
 .compact .record-info h1 {
   font-size: 27px;
 }
+
 .compact .player {
   right: 6px;
   width: 110px;
 }
+
 .compact .player-cover,
 .compact .player-meta,
 .compact .equalizer {
@@ -223,6 +252,7 @@
     filter: none;
   }
 }
+
 @keyframes slide {
   from {
     transform: translateX(0);
@@ -231,11 +261,13 @@
     transform: translateX(128px);
   }
 }
+
 @keyframes spin {
   to {
     transform: rotate(360deg);
   }
 }
+
 @keyframes appear {
   from {
     opacity: 0;
@@ -244,6 +276,7 @@
     opacity: 1;
   }
 }
+
 @keyframes rise {
   from {
     opacity: 0;
@@ -254,6 +287,7 @@
     transform: none;
   }
 }
+
 @keyframes bounce {
   to {
     transform: scaleY(1.5);
