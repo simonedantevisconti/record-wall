@@ -1,0 +1,159 @@
+.wall-header {
+  position: absolute;
+  top: 22px;
+  left: 28px;
+  right: 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 500;
+  z-index: 5;
+}
+.identity {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #d6d5d8;
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  font-weight: 800;
+}
+.wall-header small {
+  font-size: 10px;
+}
+.clock {
+  text-align: center;
+}
+.view-toggle {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  border: 1px solid #17181c55;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.view-toggle button {
+  padding: 7px 12px;
+  font: 9px var(--mono);
+  text-transform: uppercase;
+}
+.view-toggle button[aria-pressed="true"] {
+  background: var(--ink);
+  color: white;
+}
+.shelf {
+  position: absolute;
+  top: 669px;
+  height: 0;
+  display: flex;
+  align-items: flex-end;
+  gap: 0.9px;
+  isolation: isolate;
+}
+.shelf::before {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: #0004;
+  filter: blur(5px);
+  z-index: -1;
+}
+.spine {
+  position: relative;
+  flex: 0 0 17.4px;
+  height: var(--height);
+  background: var(--spine);
+  border-radius: 2px 2px 0 0;
+  box-shadow:
+    inset 2px 0 2px #fff3,
+    inset -2px 0 2px #0004;
+  transform: rotate(var(--lean));
+  transform-origin: bottom;
+  transition: transform 0.35s var(--ease);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 6px 1px;
+}
+.spine:hover,
+.spine:focus-visible {
+  transform: translateY(-12px) rotate(var(--lean));
+  z-index: 3;
+}
+.spine.raised {
+  transform: translateY(-34px) rotate(var(--lean));
+  filter: brightness(0.85);
+}
+.spine-text {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  max-height: 85px;
+  overflow: hidden;
+  text-transform: uppercase;
+  font-size: 6.6px;
+  white-space: nowrap;
+}
+.spine-text small {
+  color: inherit;
+  opacity: 0.75;
+  font: 5.2px var(--mono);
+}
+.spine-glyph {
+  font-size: 9px;
+  margin-top: 3px;
+}
+.tooltip {
+  display: none;
+  position: absolute;
+  bottom: calc(100% + 9px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 180px;
+  padding: 7px 10px;
+  background: var(--ink);
+  color: white;
+  border-radius: 4px;
+  font-size: 10px;
+  white-space: normal;
+}
+.tooltip small {
+  color: #fff9;
+  font-size: 9px;
+}
+.spine:hover .tooltip,
+.spine:focus-visible .tooltip {
+  display: block;
+}
+.compact .wall-header {
+  left: 6px;
+  right: 6px;
+}
+.compact .identity {
+  font-size: 12px;
+}
+.compact .clock {
+  font-size: 12px;
+}
+.compact .identity small,
+.compact .clock small {
+  display: none;
+}
+.compact .view-toggle button {
+  padding: 6px 8px;
+}
