@@ -1,7 +1,24 @@
-# Credenziali e variabili d'ambiente
+# Dependencies
+node_modules/
+
+# Build
+dist/
+dist-ssr/
+
+# System
+.DS_Store
+*.local
+
+# Environment
 .env
 .env.*
 !.env.example
 
 # Netlify
 .netlify/
+
+# Editor
+.vscode/
+
+# Logs
+*.log
