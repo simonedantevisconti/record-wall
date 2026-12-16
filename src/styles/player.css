@@ -118,7 +118,8 @@
   position: absolute;
   bottom: 132px;
   left: 28px;
-  max-width: calc(100% - 320px);
+  width: 28%;
+  max-width: 280px;
   animation: rise 0.6s 0.45s both;
 }
 
@@ -131,10 +132,13 @@
 .record-info h1 {
   font-size: 36px;
   font-weight: 800;
-  line-height: 1;
+  line-height: 0.98;
   letter-spacing: -0.04em;
   text-transform: uppercase;
   margin: 8px 0 10px;
+  white-space: normal;
+  overflow-wrap: break-word;
+  text-wrap: balance;
 }
 
 .player {
@@ -222,7 +226,8 @@
 
 .compact .record-info {
   left: 6px;
-  max-width: 58%;
+  width: 58%;
+  max-width: calc(100% - 130px);
 }
 
 .compact .record-info h1 {
